@@ -15,6 +15,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    if: github.repository == 'CheezyChillz/Atelier-Crumb'
     steps:
       - name: Get the latest code
         uses: actions/checkout@v4
